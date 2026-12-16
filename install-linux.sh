@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-RAW_BASE="https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-bridge/main"
+RAW_BASE="https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-koprusu/main"
 APP_DIR="$HOME/.local/share/evren-claude-bridge"
 UNIT_DIR="$HOME/.config/systemd/user"
 UNIT_FILE="$UNIT_DIR/evren-claude-bridge.service"

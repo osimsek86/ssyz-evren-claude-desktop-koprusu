@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$rawBase = "https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-bridge/main"
+$rawBase = "https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-koprusu/main"
 $appDir = Join-Path $env:LOCALAPPDATA "evren-claude-bridge"
 New-Item -ItemType Directory -Force -Path $appDir | Out-Null
 

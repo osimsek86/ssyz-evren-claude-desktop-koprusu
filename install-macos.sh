@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-RAW_BASE="https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-bridge/main"
+RAW_BASE="https://raw.githubusercontent.com/osimsek86/evren-claude-desktop-koprusu/main"
 APP_DIR="$HOME/Library/Application Support/evren-claude-bridge"
 PLIST="$HOME/Library/LaunchAgents/tr.org.ssyz.evren.claude-bridge.plist"
 PYBIN="$(command -v python3 || true)"
