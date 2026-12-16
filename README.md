@@ -24,17 +24,17 @@ This tiny, zero-dependency Python 3 local bridge (`127.0.0.1:4318`) translates m
 
 ### macOS (Terminal — `launchd` background service)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/install-macos.sh | bash
+curl -fsSL https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/install-macos.sh | bash
 ```
 
 ### Windows (PowerShell 5.1 / 7+ — background Startup shortcut)
 ```powershell
-irm https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/install-windows.ps1 | iex
+irm https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/install-windows.ps1 | iex
 ```
 
 ### Linux (`systemd --user` background service)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/install-linux.sh | bash
+curl -fsSL https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/install-linux.sh | bash
 ```
 
 ## Connect Claude Desktop (30 seconds)
@@ -49,9 +49,9 @@ curl -fsSL https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/mai
 
 ## One-Line Uninstall
 
-- **macOS:** `curl -fsSL https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/uninstall-macos.sh | bash`
-- **Windows:** `irm https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/uninstall-windows.ps1 | iex`
-- **Linux:** `curl -fsSL https://raw.githubusercontent.com/osimsek86/kunduz-claude-koprusu/main/uninstall-linux.sh | bash`
+- **macOS:** `curl -fsSL https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/uninstall-macos.sh | bash`
+- **Windows:** `irm https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/uninstall-windows.ps1 | iex`
+- **Linux:** `curl -fsSL https://raw.githubusercontent.com/osimsek86/ssyz-evren-claude-desktop-koprusu/main/uninstall-linux.sh | bash`
 
 ## License
 
