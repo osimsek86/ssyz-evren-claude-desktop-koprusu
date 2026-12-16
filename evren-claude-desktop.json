@@ -1,0 +1,35 @@
+{
+  "inferenceProvider": "gateway",
+  "inferenceCredentialKind": "static",
+  "inferenceGatewayBaseUrl": "http://127.0.0.1:4318",
+  "inferenceGatewayAuthScheme": "bearer",
+  "modelDiscoveryEnabled": false,
+  "toolSearchEnabled": false,
+  "inferenceGatewayAutoModeServerChecks": false,
+  "inferenceModels": [
+    {
+      "name": "claude-sonnet-5",
+      "labelOverride": "DeepSeek V4.1 Flash",
+      "anthropicFamilyTier": "sonnet",
+      "behavesAs": "claude-sonnet-5"
+    },
+    {
+      "name": "claude-sonnet-4-6",
+      "labelOverride": "Qwen 3.8 Flash Next",
+      "anthropicFamilyTier": "sonnet",
+      "behavesAs": "claude-sonnet-4-6"
+    },
+    {
+      "name": "claude-haiku-4-5",
+      "labelOverride": "Gemma 4 31B",
+      "anthropicFamilyTier": "haiku",
+      "behavesAs": "claude-haiku-4-5"
+    },
+    {
+      "name": "claude-opus-5",
+      "labelOverride": "GLM 5.3",
+      "anthropicFamilyTier": "opus",
+      "behavesAs": "claude-opus-5"
+    }
+  ]
+}
